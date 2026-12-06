@@ -43,3 +43,12 @@ Mock.Config.Latency = NumberRange.new(0.05, 0.2)
 - OrderedDataStore entries with equal values come back sorted by key. Live sorts them in a hash order.
 - `ListKeysAsync` lists keys in alphabetical order. Live lists them in a hash order.
 - The storage limit uses the uncompressed JSON size, so it is stricter than live.
+
+## Installation
+
+### Wally
+
+```toml
+[server-dependencies]
+Mock = "xonae/mock@0.1.0"
+```
