@@ -1,0 +1,20 @@
+name: Run tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: paradoxum-games/setup-rokit@v3
+        with:
+          cache: true
+
+      - run: selene src test.luau
+
+      - run: sh scripts/test.sh

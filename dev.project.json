@@ -1,0 +1,11 @@
+{
+	"name": "mock-dev",
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			"$path": "Packages",
+			"Mock": {"$path": "./default.project.json"}
+		}
+	}
+}
